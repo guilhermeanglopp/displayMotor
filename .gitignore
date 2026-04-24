@@ -1,0 +1,22 @@
+.pio/
+
+# Arquivos e pastas de configuração local da IDE
+.vscode/
+!.vscode/extensions.json
+
+# Diretórios de cache/IDE
+.idea/
+.clangd/
+.cache/
+
+# Arquivos temporários e de sistema
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Bytecode Python (caso use scripts auxiliares)
+__pycache__/
+*.pyc
